@@ -4,5 +4,7 @@
 # Detalles
 
 > [Entregable](Entregable)
+> [Guía de estilos](#)
+> [Reglas de programación](#)
 
 
