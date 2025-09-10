@@ -3,8 +3,8 @@
 
 # Detalles
 
-> [Entregable](Entregable)
-> [Guía de estilos](#)
-> [Reglas de programación](#)
+> * [Entregable](Entregable)
+> * [Guía de estilos](Guía_de_estilos)
+> * [Reglas de programación](Reglas_de_programación)
 
 
