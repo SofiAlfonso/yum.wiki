@@ -4,7 +4,7 @@
 # Detalles
 
 > * [Entregable](Entregable)
-> * [Guía de estilos](Guía_de_estilos)
+> * [Guía de estilos](Guía_de_estilo)
 > * [Reglas de programación](Reglas_de_programación)
 
 
