@@ -1,13 +1,13 @@
 # 1. Logo equipo
 <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/074aacf8-02f4-4666-bf22-c9aba56d3a47" />
 
-> ## Slogan: 
-> > Come rico, vive sano, cocina con inteligencia.
+## Slogan: 
+> Come rico, vive sano, cocina con inteligencia.
 
-> ## Colores de la marca: 
-> > * #23b387  
-> > * #ffffff 
-> > * #000000
+## Colores de la marca: 
+> * #23b387  
+> * #ffffff 
+> * #000000
 
 # 2. Modelo verbal definitivo
 
