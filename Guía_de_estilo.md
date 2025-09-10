@@ -39,9 +39,9 @@
 
 
 
-* Los archivos compartidos entre apps deben ir en la app core, así está será la única app que define modelos y forms
-* Cada aplicación contiene sólo lo que únicamente ella usa
-* La autenticación tiene su propia aplicación
+> * Los archivos compartidos entre apps deben ir en la app core, así está será la única app que define modelos y forms
+> * Cada aplicación contiene sólo lo que únicamente ella usa
+> * La autenticación tiene su propia aplicación
 
 # 4. Comentarios
 * Se usará la menor cantidad de comentarios con el objetivo de mantener el código legible y poco cargado. 
