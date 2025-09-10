@@ -19,6 +19,7 @@
 
 # 3. Estructura de carpetas
 
+'''
 project/
 ├── app_name/
 │   ├── models.py        # Definición de los modelos de la aplicación
@@ -31,8 +32,9 @@ project/
 │       └── app_name/    # Archivos estáticos (CSS, JS, imágenes)
 ├── manage.py            # Script principal para ejecutar comandos de Django
 └── project/
-    ├── settings.py      # Configuración global del proyecto
-    ├── urls.py          # Enrutador principal
+├── settings.py      # Configuración global del proyecto
+├── urls.py          # Enrutador principal 
+'''
 
 * Los archivos compartidos entre apps deben ir en la app core, así está será la única app que define modelos y forms
 * Cada aplicación contiene sólo lo que únicamente ella usa
