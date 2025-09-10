@@ -1,6 +1,8 @@
 # YUM
 > YUM es una aplicación web que permite a los usuarios publicar y explorar recetas con información nutricional, ingredientes y reseñas. Está diseñada para ayudar a las personas a alimentarse mejor, facilitando la elección de recetas según ingredientes, valor nutricional y preferencias. YUM ofrece acompañamiento con inteligencia artificial y promueve hábitos alimenticios saludables, haciéndolo fácil y accesible para todos.
 
-[Entregable](Entregable.md)
+# Detalles
+
+> [Entregable](Entregable)
 
 
