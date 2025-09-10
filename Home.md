@@ -6,5 +6,7 @@
 > * [Entregable](Entregable)
 > * [Guía de estilos](Guía_de_estilo)
 > * [Reglas de programación](Reglas_de_programación)
+> * [Funcionalidades interesantes](Funcionalidades_interesantes)
+> * [Pantallazos](Pantallazos)
 
 
