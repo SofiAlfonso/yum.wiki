@@ -31,3 +31,4 @@
 <img width="770" height="941" alt="Clases drawio" src="https://github.com/user-attachments/assets/0e4abefb-8b2d-4710-9694-fd6fc22a82df" />
 
 # 4. Diagrama de arquitectura
+<img width="1202" height="1081" alt="arquitectura drawio" src="https://github.com/user-attachments/assets/edc0fcbe-a7fe-45be-8796-9064649d4199" />
